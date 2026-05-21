@@ -1,0 +1,35 @@
+# ============================================================
+# Agentic Automator — Phase 1 Ingestion Pipeline
+# Python 3.11+
+#
+# Quickstart:  pip install -r requirements.txt
+# With OCR:    pip install -r requirements.txt -r requirements-ocr.txt
+# With API:    pip install -r requirements.txt -r requirements-api.txt
+# ============================================================
+
+# --- PDF low-level engineering layer (inspection + routing)
+PyMuPDF>=1.23.0
+
+# --- Semantic document parsing
+docling>=2.0.0
+
+# --- Data modelling + configuration
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# --- CLI
+typer>=0.12.0
+
+# --- Console / logging
+rich>=13.0.0
+
+# --- Image processing (OCR path)
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# --- DataFrame support (table export fallback + TableExtractor)
+pandas>=2.0.0
+
+# --- Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

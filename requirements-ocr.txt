@@ -1,0 +1,8 @@
+# OCR dependencies — only required for scanned PDFs
+# Install the CPU variant:
+#   pip install -r requirements-ocr.txt
+# GPU variant (CUDA):
+#   pip install paddlepaddle-gpu paddleocr
+
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
